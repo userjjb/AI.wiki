@@ -1,3 +1,5 @@
+# Infrastructure
+* [Are you using PyTorch or TensorFlow going into 2022?]https://www.reddit.com/r/MachineLearning/comments/rga91a/d_are_you_using_pytorch_or_tensorflow_going_into/)
 # Basic
 * Neural networks from scratch: nnfs.io <br>
 and associated playlist: https://www.youtube.com/playlist?list=PLQVvvaa0QuDcjD5BAw2DxE6OF2tius3V3
