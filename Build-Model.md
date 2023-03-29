@@ -1,5 +1,6 @@
 # Basic
-* Neural networks from scratch: nnfs.io
+* Neural networks from scratch: nnfs.io <br>
+and associated playlist: https://www.youtube.com/playlist?list=PLQVvvaa0QuDcjD5BAw2DxE6OF2tius3V3
 
 # ChatGPT
 https://www.reddit.com/r/MachineLearning/comments/11v6bvv/p_lets_build_chatgpt/
