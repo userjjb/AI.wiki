@@ -6,3 +6,7 @@
 
 # Meta
 * [If you had to pick 10-20 significant papers that summarize the research trajectory of AI from the past 100 years what would they be?](https://www.reddit.com/r/MachineLearning/comments/zetvmd/d_if_you_had_to_pick_1020_significant_papers_that/)
+
+# Misc
+* [On neural differential equations](https://arxiv.org/abs/2202.02435) <br>
+[author reddit thread](https://www.reddit.com/r/MachineLearning/comments/snmtzn/r_phd_thesis_on_neural_differential_equations/)
