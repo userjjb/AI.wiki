@@ -20,6 +20,6 @@ https://www.reddit.com/r/MachineLearning/comments/11okrni/discussion_compare_ope
 
 > more than that, GPT is unidirectional, which is really not great a sentence embedder
 
-> **phys_user**
+**phys_user**
 > Looks like text-embedding-ada-002 is already on the MTEB leaderboard! It comes in at #4 overall, and has the highest performance for clustering.
 > You might also want to look into SentEval, which can help you test the embedding performance on a variety of tasks: https://github.com/facebookresearch/SentEval
