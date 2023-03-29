@@ -6,3 +6,20 @@ https://www.reddit.com/r/MachineLearning/comments/11okrni/discussion_compare_ope
 ***
 > My main goal was to just visualize the embeddings to see if they are grossly different. They are not. That is just a qualitative view. My second goal was to use the embeddings with a trivial supervised classifier. The dataset is labeled with four labels. So I made a generic network to see if there was any consistency in the training. And regardless of hyperparameters, the OpenAI embeddings seemed to always outperform the SentenceTransformer embeddings, slightly but consistency.<br>
 > This was not meant to be rigorous. I did this to get a general feel of the quality of the embeddings, plus to get a little experience with the OpenAI API.
+***
+**rshah4**
+> Two quick tips for finding the best embedding models:
+> Sentence Transformers documentation compares models: https://www.sbert.net/docs/pretrained_models.html
+> Massive Text Embedding Benchmark (MTEB) Leaderboard has 47 different models: https://huggingface.co/spaces/mteb/leaderboard
+> These will help you compare different models across a lot of benchmark datasets so you can figure out the best one for your use case.
+> https://www.reddit.com/r/MachineLearning/comments/11okrni/discussion_compare_openai_and_sentencetransformer/jbtfzig
+> Also, not sure about a recent comparison, but Nils Reimers also tried to empirically analyze OpenAI's embeddings here: https://twitter.com/Nils_Reimers/status/1487014195568775173
+> He found across 14 datasets that the OpenAI 175B model is actually worse than a tiny MiniLM 22M parameter model that can run in your browser.
+
+> That’s to be expected, no? No model is going to be perfect regardless of how it performs on a set (of datasets) as a whole
+
+> more than that, GPT is unidirectional, which is really not great a sentence embedder
+
+> **phys_user**
+> Looks like text-embedding-ada-002 is already on the MTEB leaderboard! It comes in at #4 overall, and has the highest performance for clustering.
+> You might also want to look into SentEval, which can help you test the embedding performance on a variety of tasks: https://github.com/facebookresearch/SentEval
