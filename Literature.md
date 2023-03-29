@@ -1,2 +1,2 @@
-If you had to pick 10-20 significant papers that summarize the research trajectory of AI from the past 100 years what would they be? <br>
+*If you had to pick 10-20 significant papers that summarize the research trajectory of AI from the past 100 years what would they be? <br>
 https://www.reddit.com/r/MachineLearning/comments/zetvmd/d_if_you_had_to_pick_1020_significant_papers_that/
