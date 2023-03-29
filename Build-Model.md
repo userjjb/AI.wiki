@@ -1,3 +1,6 @@
+# Basic
+* Neural networks from scratch: nnfs.io
+
 # ChatGPT
 https://www.reddit.com/r/MachineLearning/comments/11v6bvv/p_lets_build_chatgpt/
 
