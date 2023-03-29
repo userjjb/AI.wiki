@@ -1,0 +1,9 @@
+# ChatGPT
+https://www.reddit.com/r/MachineLearning/comments/11v6bvv/p_lets_build_chatgpt/
+
+> Hi all, I just made a tutorial on how to build a basic RLHF system on top of Andrej Karpathy's nanoGPT. I'm grateful to have gotten a thumbs up on Twitter from the legend himself, always a bit nerve wracking making this sort of thing.
+> I'm sharing this here because I'd love to go deeper into teaching and building this out, if people are interested in watching this sort of thing. Would be very helpful to hear your thoughts.
+> Here's the code:
+> https://github.com/sanjeevanahilan/nanoChatGPT
+> The video:
+> https://m.youtube.com/watch?v=soqTT0o1ZKo&feature=youtu.be
