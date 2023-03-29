@@ -9,3 +9,5 @@
 ## Some machine learning engineering projects that I would think are cool | Buck Shlegeris
 https://docs.google.com/document/d/1YJ-HMzCGJOuf6XikFjLxaUjKncM2zZbCIx_mwZU7bok/
 
+# Networking
+* https://www.reddit.com/r/HPC/comments/q42h1n/hiring_hpc_and_ai_software_engineer_microsoft/
