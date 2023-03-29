@@ -13,3 +13,4 @@
 # Misc
 * [_On neural differential equations_](https://arxiv.org/abs/2202.02435) <br>
 [author reddit thread](https://www.reddit.com/r/MachineLearning/comments/snmtzn/r_phd_thesis_on_neural_differential_equations/)
+* [_A Formal Measure of Machine Intelligence_](https://arxiv.org/pdf/cs/0605024.pdf)
