@@ -1,7 +1,7 @@
 # Scaling
 * [_Language Models are Unsupervised Multitask Learners_](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
-* [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
-* [Beyond neural scaling laws: beating power law scaling via data pruning](https://arxiv.org/abs/2206.14486) <br>
+* [_Scaling Laws for Neural Language Models_](https://arxiv.org/abs/2001.08361)
+* [_Beyond neural scaling laws: beating power law scaling via data pruning_](https://arxiv.org/abs/2206.14486) <br>
 [author reddit thread](https://www.reddit.com/r/MachineLearning/comments/w3w8lh/r_beyond_neural_scaling_laws_beating_power_law/)
 
 # Meta
