@@ -1,6 +1,5 @@
 # Scaling
-* [Scaling Laws for Neural Language Models]
-(https://arxiv.org/abs/2001.08361)
+* [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
 * Beyond neural scaling laws: beating power law scaling via data pruning <br>
 https://arxiv.org/abs/2206.14486 <br>
 author reddit thread: https://www.reddit.com/r/MachineLearning/comments/w3w8lh/r_beyond_neural_scaling_laws_beating_power_law/
