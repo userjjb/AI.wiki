@@ -1,0 +1,1 @@
+*  If you're only familiar with introductory real analysis (or no real analysis), then Lang's Real and Functional Analysis would be more appropriate (than baby Rudin)
