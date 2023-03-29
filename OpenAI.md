@@ -9,3 +9,5 @@ Main page: https://platform.openai.com/docs/guides/embeddings/what-are-embedding
 * New Ada-002 model; from: https://openai.com/blog/new-and-improved-embedding-model
 * The new model, text-embedding-ada-002, replaces five separate models for text search, text similarity, and code search, and outperforms our previous most capable model, Davinci, at most tasks, while being priced 99.8% lower.
 * Evaluated performance based on methods in [Text and Code Embeddings by Contrastive Pre-Training](https://arxiv.org/abs/2201.10005)
+
+# Fine Tuning
