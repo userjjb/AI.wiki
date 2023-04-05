@@ -1,3 +1,4 @@
+# Pricing
 https://openai.com/pricing
 
 # Estimation of GPT-3 base models size:
