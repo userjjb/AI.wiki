@@ -11,3 +11,4 @@ Main page: https://platform.openai.com/docs/guides/embeddings/what-are-embedding
 * Evaluated performance based on methods in [Text and Code Embeddings by Contrastive Pre-Training](https://arxiv.org/abs/2201.10005)
 
 # Fine Tuning
+https://platform.openai.com/docs/guides/fine-tuning
