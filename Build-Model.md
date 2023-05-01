@@ -13,3 +13,8 @@ https://www.reddit.com/r/MachineLearning/comments/11v6bvv/p_lets_build_chatgpt/
 > https://github.com/sanjeevanahilan/nanoChatGPT<br>
 > The video:<br>
 > https://m.youtube.com/watch?v=soqTT0o1ZKo&feature=youtu.be
+
+# minGPT
+* A PyTorch re-implementation of [GPT](https://github.com/openai/gpt-2), both training and inference. minGPT tries to be small, clean, interpretable and educational, as most of the currently available GPT model implementations can a bit sprawling. GPT is not a complicated model and this implementation is appropriately about 300 lines of code
+* https://www.reddit.com/r/learnmachinelearning/comments/q1932n/mingpt_a_small_and_educational_implementation_of/
+* https://github.com/karpathy/minGPT
