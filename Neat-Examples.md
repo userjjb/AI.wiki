@@ -1,4 +1,4 @@
-* http://keldon.net/rftg/
+
 
 * https://www.engraved.blog/building-a-virtual-machine-inside/
 
@@ -6,3 +6,7 @@
 and reddit thread: https://www.reddit.com/r/artificial/comments/y1d8jh/i_was_tired_of_spending_hours_researching/
 
 * [Competitive programming with AlphaCode](https://www.deepmind.com/blog/competitive-programming-with-alphacode)
+
+## Less Relevant
+* http://keldon.net/rftg/
+* https://keiwan.itch.io/evolution
