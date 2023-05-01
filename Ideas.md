@@ -1,0 +1,2 @@
+* _Unlike our brains, where any neuron can connect to any other neuron within a certain physical distance, artificial neural networks have separate layers, connections, and directions of data propagation._
+Are there any NN models that *do* use spatial locality for connections?
