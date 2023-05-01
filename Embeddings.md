@@ -1,3 +1,6 @@
+# Rob Miles Computerphile video
+https://www.youtube.com/watch?v=gQddtTdmG_8
+
 # Reddit post by [Simusid](https://www.reddit.com/user/Simusid)
 https://www.reddit.com/r/MachineLearning/comments/11okrni/discussion_compare_openai_and_sentencetransformer/
 ![](https://i.redd.it/7muze2s684na1.png)
