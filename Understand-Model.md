@@ -4,3 +4,6 @@
 
 # Transformer
 * http://jalammar.github.io/illustrated-transformer/
+* https://www.youtube.com/watch?v=_UVfwBqcnbM
+* https://www.youtube.com/watch?v=4Bdc55j80l8
+
