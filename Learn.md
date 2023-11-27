@@ -4,6 +4,9 @@ https://www.youtube.com/watch?v=XfpMkf4rD6E
 # JAX
 https://www.kaggle.com/code/truthr/learn-jax-from-linear-regression-to-neural-networ?scriptVersionId=91121887
 
+# Code Camp
+https://www.youtube.com/watch?v=V_xro1bcAuA
+
 # 100 Page ML book
 * I posted online that most books on machine learning are too thick, which makes machine learning look very complex as engineering domain. I said that if I was to write a book on machine learning it would be a hundred-page book. So I wrote that book, called it "The Hundred-Page Machine Learning Book".
 * https://www.reddit.com/r/IAmA/comments/aknzs8/im_andriy_burkov_the_author_of_the_amazon/
