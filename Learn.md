@@ -1,3 +1,6 @@
+# Supplement to Official Karpathy videos
+https://www.youtube.com/watch?v=XfpMkf4rD6E
+
 # JAX
 https://www.kaggle.com/code/truthr/learn-jax-from-linear-regression-to-neural-networ?scriptVersionId=91121887
 
