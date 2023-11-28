@@ -11,7 +11,8 @@ https://www.reddit.com/r/MachineLearning/comments/133styi/p_understanding_large_
 [author reddit thread](https://www.reddit.com/r/MachineLearning/comments/w3w8lh/r_beyond_neural_scaling_laws_beating_power_law/)
 
 # Other
-AI grokking (I first saw on Reddit [here](https://www.reddit.com/r/MachineLearning/comments/182rdi9/comment/kakiur6/?context=3&share_id=xt-8qDVzMGTHquLudjHFB))
+AI grokking -I first saw on Reddit [here](https://www.reddit.com/r/MachineLearning/comments/182rdi9/comment/kakiur6/?context=3&share_id=xt-8qDVzMGTHquLudjHFB)), and the paper is [GROKKING: GENERALIZATION BEYOND OVERFITTING ON SMALL ALGORITHMIC DATASETS
+](https://arxiv.org/pdf/2201.02177.pdf)
 
 # Meta
 * [If you had to pick 10-20 significant papers that summarize the research trajectory of AI from the past 100 years what would they be?](https://www.reddit.com/r/MachineLearning/comments/zetvmd/d_if_you_had_to_pick_1020_significant_papers_that/)
