@@ -1,4 +1,6 @@
-# Supplement to Official Karpathy videos
+# Karpathy Zero to Hero
+https://www.youtube.com/@AndrejKarpathy/videos
+and then:
 https://www.youtube.com/watch?v=XfpMkf4rD6E
 
 # JAX
