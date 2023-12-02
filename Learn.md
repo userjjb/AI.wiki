@@ -6,6 +6,8 @@ https://www.youtube.com/watch?v=XfpMkf4rD6E
 # Mechanistic Interpretability
 https://dynalist.io/d/n2ZWtnoYHrU1s4vnFSAQ519J#z=M3vTmlndMJTgnL1-t1IAsTaR
 
+https://arena-ch1-transformers.streamlit.app/
+
 https://arxiv.org/pdf/2309.08600.pdf
 
 sparse dictionary learning?
