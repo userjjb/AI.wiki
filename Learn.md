@@ -4,6 +4,7 @@ and then:
 https://www.youtube.com/watch?v=XfpMkf4rD6E
 
 # Mechanistic Interpretability
+https://mechinterp.com/reading-group
 Safety Camp: Alice Rigg
 https://dynalist.io/d/n2ZWtnoYHrU1s4vnFSAQ519J#z=M3vTmlndMJTgnL1-t1IAsTaR
 
