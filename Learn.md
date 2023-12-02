@@ -10,6 +10,8 @@ https://arxiv.org/pdf/2309.08600.pdf
 
 sparse dictionary learning?
 
+https://github.com/neelnanda-io/TransformerLens
+
 # JAX
 https://www.kaggle.com/code/truthr/learn-jax-from-linear-regression-to-neural-networ?scriptVersionId=91121887
 
