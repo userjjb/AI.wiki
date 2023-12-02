@@ -3,6 +3,10 @@ https://www.youtube.com/@AndrejKarpathy/videos
 and then:
 https://www.youtube.com/watch?v=XfpMkf4rD6E
 
+# Mechanistic Interpretability
+https://dynalist.io/d/n2ZWtnoYHrU1s4vnFSAQ519J#z=M3vTmlndMJTgnL1-t1IAsTaR
+https://arxiv.org/pdf/2309.08600.pdf
+
 # JAX
 https://www.kaggle.com/code/truthr/learn-jax-from-linear-regression-to-neural-networ?scriptVersionId=91121887
 
