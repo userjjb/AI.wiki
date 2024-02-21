@@ -1,3 +1,8 @@
+# Full curriculum
+https://work.caltech.edu/telecourse
+
+Something that uses Russell's book?
+
 # Karpathy Zero to Hero
 https://www.youtube.com/@AndrejKarpathy/videos
 and then:
