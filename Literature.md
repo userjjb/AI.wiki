@@ -15,8 +15,8 @@ https://www.reddit.com/r/MachineLearning/comments/133styi/p_understanding_large_
 ](https://arxiv.org/pdf/2201.02177.pdf)
 * Promising new model architecture
 https://arxiv.org/abs/2312.00752
-* IQ of LLMs
-https://reddit.com/r/MachineLearning/s/Z0YlWmOFj9
+* IQ of LLMs <br>
+https://reddit.com/r/MachineLearning/s/Z0YlWmOFj9 <br>
 https://arxiv.org/abs/2310.11616
 
 # Meta
