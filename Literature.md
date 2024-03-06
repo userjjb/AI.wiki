@@ -15,6 +15,9 @@ https://www.reddit.com/r/MachineLearning/comments/133styi/p_understanding_large_
 ](https://arxiv.org/pdf/2201.02177.pdf)
 * Promising new model architecture
 https://arxiv.org/abs/2312.00752
+* IQ of LLMs
+https://reddit.com/r/MachineLearning/s/Z0YlWmOFj9
+https://arxiv.org/abs/2310.11616
 
 # Meta
 * [If you had to pick 10-20 significant papers that summarize the research trajectory of AI from the past 100 years what would they be?](https://www.reddit.com/r/MachineLearning/comments/zetvmd/d_if_you_had_to_pick_1020_significant_papers_that/)
