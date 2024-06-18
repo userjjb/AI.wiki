@@ -1,6 +1,6 @@
 ## LLM to Read
 https://www.reddit.com/r/MachineLearning/comments/133styi/p_understanding_large_language_models_a/
-https://www.reddit.com/r/MachineLearning/comments/1d2ptil/d_question_about_you_only_cache_once/
+https://www.reddit.com/r/MachineLearning/comments/1d2ptil/d_question_about_you_only_cache_once/l64s40s/?context=3&share_id=L9-lTj9yGziA8uVJX0TQm
 
 # Landmark
 * [_Language Models are Unsupervised Multitask Learners_](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
