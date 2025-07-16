@@ -5,6 +5,7 @@ https://www.alignmentforum.org/posts/iGuwZTHWb6DFY3sKB/fact-finding-attempting-t
 https://www.youtube.com/watch?v=9-Jl0dxWQs8
 * Maybe relevant Anthropic work:<br>
 https://transformer-circuits.pub/2025/attribution-graphs/methods.html
+* So if MLPs are used to store data, can we separate data storage from processing? Is this the most efficient way to store the data, within the model? What if the data was stored outside the model? This could dramatically reduce # of params.
 
 # Other
 * _Unlike our brains, where any neuron can connect to any other neuron within a certain physical distance, artificial neural networks have separate layers, connections, and directions of data propagation._ <br>
