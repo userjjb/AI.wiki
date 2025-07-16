@@ -3,7 +3,7 @@
 https://www.alignmentforum.org/posts/iGuwZTHWb6DFY3sKB/fact-finding-attempting-to-reverse-engineer-factual-recall
 * 3B1B video that does a good summary:<br>
 https://www.youtube.com/watch?v=9-Jl0dxWQs8
-*Maybe relevant Anthropic work:<br>
+* Maybe relevant Anthropic work:<br>
 https://transformer-circuits.pub/2025/attribution-graphs/methods.html
 
 # Other
